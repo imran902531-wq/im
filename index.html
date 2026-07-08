@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Surprise</title>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    font-family:Arial;
+}
+button{
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div align="center">
+<h1>🎁 Click the Button 🎁</h1>
+<button onclick="show()">Open Surprise</button>
+<h2 id="msg"></h2>
+</div>
+
+<script>
+function show(){
+    document.getElementById("msg").innerHTML="🎉 OK da Shyamm 😄 🎉";
+}
+</script>
+
+</body>
+</html>
